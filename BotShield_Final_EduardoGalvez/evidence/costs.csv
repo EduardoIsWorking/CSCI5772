@@ -1,0 +1,7 @@
+defense,accounts,requests,latency_us_mean,latency_us_p95,latency_us_p99,throughput_req_per_s_one_core,defense_state_kb,bytes_per_account
+rate_limit,430,8838,1.72,2.61,3.56,583052,1101.4,2622
+botshield,430,8828,53.14,83.88,99.21,18818,3713.4,8843
+rate_limit,1075,25183,1.53,2.25,3.31,651690,2891.2,2754
+botshield,1075,23102,65.04,114.53,169.2,15376,9308.4,8866
+rate_limit,2150,51562,1.78,2.69,4.91,562314,5848.8,2785
+botshield,2150,46361,59.93,91.12,111.1,16685,18770.6,8940

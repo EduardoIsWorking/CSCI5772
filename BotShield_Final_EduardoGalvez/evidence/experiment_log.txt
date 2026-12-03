@@ -1,0 +1,33 @@
+[1/6] calibrating thresholds on benign traffic (seeds 101-105)
+{
+ "device_only": {
+  "throttle": 0.100001,
+  "challenge": 0.125001,
+  "block": 0.291667
+ },
+ "behavior_only": {
+  "throttle": 0.176397,
+  "challenge": 0.195025,
+  "block": 0.292513
+ },
+ "botshield_v1": {
+  "throttle": 0.248573,
+  "challenge": 0.285039,
+  "block": 0.499991
+ },
+ "botshield": {
+  "throttle": 0.197907,
+  "challenge": 0.226995,
+  "block": 0.41918
+ }
+}
+[2/6] main comparison: 11 scenarios x 8 defenses x 5 seeds (5s)
+[3/6] ROC analysis in monitor mode (109s)
+[4/6] learned weights, leave-one-attack-out (183s)
+[5/6] stress sweeps (202s)
+[6/6] cost measurements (329s)
+Done in 376s. Results in evidence/
+
+real	6m16.177s
+user	11m27.230s
+sys	0m0.367s

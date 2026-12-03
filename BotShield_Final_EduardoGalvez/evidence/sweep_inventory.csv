@@ -1,0 +1,13 @@
+scenario,defense,x,bot_share,bot_units,detection_rate,false_positive_rate,benign_challenged,benign_blocked,bot_share_std,n_seeds
+timing_mimicry,rate_limit,50,0.38,19.0,0.0,0.0,0.0,0.0,0.0163,3
+timing_mimicry,botshield,50,0.0,0.0,1.0,0.0192,0.0125,0.0,0.0,3
+timing_mimicry,rate_limit,150,0.3889,58.3333,0.0,0.0,0.0,0.0,0.0083,3
+timing_mimicry,botshield,150,0.0067,1.0,1.0,0.0225,0.0208,0.0,0.0094,3
+timing_mimicry,rate_limit,500,0.167,60.0,0.0,0.0,0.0,0.0,0.0013,3
+timing_mimicry,botshield,500,0.087,30.0,1.0,0.0225,0.0217,0.0,0.0167,3
+phone_farm_mimicry,rate_limit,50,0.4133,20.6667,0.0,0.0,0.0,0.0,0.0249,3
+phone_farm_mimicry,botshield,50,0.0,0.0,1.0,0.02,0.0133,0.0,0.0,3
+phone_farm_mimicry,rate_limit,150,0.3933,59.0,0.0,0.0,0.0,0.0,0.0054,3
+phone_farm_mimicry,botshield,150,0.0022,0.3333,1.0,0.0217,0.02,0.0,0.0031,3
+phone_farm_mimicry,rate_limit,500,0.167,60.0,0.0,0.0,0.0,0.0,0.0013,3
+phone_farm_mimicry,botshield,500,0.0208,6.6667,1.0,0.0217,0.0208,0.0,0.0155,3

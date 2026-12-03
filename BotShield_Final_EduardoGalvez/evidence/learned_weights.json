@@ -1,0 +1,18 @@
+{
+  "bias": -4.1921,
+  "weights": {
+    "attest": 2.3005,
+    "hw_fanout": 0.0456,
+    "acct_fanout": 0.0,
+    "fresh": 2.5617,
+    "sensor": 4.8953,
+    "subnet": 0.1271,
+    "cohort": 0.4449,
+    "rate": 3.062,
+    "regular": 0.4758,
+    "speed": 5.002,
+    "funnel": 0.3245,
+    "no_touch": 0.3245,
+    "tap_mismatch": 1.6175
+  }
+}

@@ -1,0 +1,21 @@
+held_out_attack,model,auc,tpr_at_fpr_2pct
+single_bot,hand-set v2,1.0,1.0
+single_bot,learned (LOAO),1.0,1.0
+multi_acct_same_device,hand-set v2,1.0,1.0
+multi_acct_same_device,learned (LOAO),1.0,1.0
+rotating_ids,hand-set v2,1.0,1.0
+rotating_ids,learned (LOAO),1.0,1.0
+high_freq_monitor,hand-set v2,1.0,1.0
+high_freq_monitor,learned (LOAO),1.0,1.0
+parallel_checkout,hand-set v2,1.0,1.0
+parallel_checkout,learned (LOAO),1.0,1.0
+timing_mimicry,hand-set v2,1.0,1.0
+timing_mimicry,learned (LOAO),0.9194,0.1333
+phone_farm_rotation,hand-set v2,1.0,1.0
+phone_farm_rotation,learned (LOAO),1.0,1.0
+phone_farm_scripted,hand-set v2,1.0,1.0
+phone_farm_scripted,learned (LOAO),1.0,1.0
+phone_farm_mimicry,hand-set v2,1.0,1.0
+phone_farm_mimicry,learned (LOAO),1.0,1.0
+adaptive_farm,hand-set v2,0.9298,0.1267
+adaptive_farm,learned (LOAO),0.9598,0.3867

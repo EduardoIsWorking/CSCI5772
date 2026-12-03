@@ -1,0 +1,9 @@
+{
+  "telemetry_json_bytes": 64,
+  "fields": [
+    "t",
+    "touches",
+    "impulses",
+    "accel_var"
+  ]
+}

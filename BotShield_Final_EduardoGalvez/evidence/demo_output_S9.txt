@@ -1,0 +1,28 @@
+
+=== BotShield demo ===
+Store: mobile-app product drop, 100 units at t=60s + 50 restock at t=360s, limit 2 per account
+Benign: 250 drop-day shoppers (20% fast 'enthusiasts', shared household phones, carrier NAT,
+        campus Wi-Fi, 4% rooted phones, 10% brand-new phones) + 150 background shoppers
+Note: 'CAPTCHA on every checkout' flags nobody, so its detection rate is n/a
+
+[1] NORMAL SYSTEM (no attacker)
+  no defense                   bots got   0/150  humans got 150   bots detected   n/a   benign flagged  0.0%   scoring   0.6 us/req
+
+[2] ATTACK: S9: 30 identical bulk-bought phones on a shelf, human-like timing
+  no defense                   bots got  59/150  humans got  91   bots detected   n/a   benign flagged  0.0%   scoring   0.5 us/req
+  rate limit                   bots got  59/150  humans got  91   bots detected    0%   benign flagged  0.0%   scoring   1.5 us/req
+  CAPTCHA on every checkout    bots got  39/150  humans got 111   bots detected   n/a   benign flagged  0.0%   scoring   1.6 us/req
+  attestation gate             bots got  59/150  humans got  91   bots detected    0%   benign flagged  0.0%   scoring   5.5 us/req
+
+[3] DEFENSE (thresholds calibrated on benign traffic only)
+  device-only                  bots got  12/150  humans got 138   bots detected   97%   benign flagged  1.8%   scoring  63.9 us/req
+  behavior-only                bots got   1/150  humans got 149   bots detected  100%   benign flagged  2.2%   scoring  70.7 us/req
+  BotShield v1 (progress)      bots got  38/150  humans got 112   bots detected   57%   benign flagged  1.5%   scoring  57.9 us/req
+  BotShield (final)            bots got   1/150  humans got 149   bots detected  100%   benign flagged  2.0%   scoring  60.0 us/req
+
+[4] WHY: score breakdown (monitor mode, max score per account)
+  thresholds: throttle R>=0.197907, challenge R>=0.226995, block R>=0.41918
+  median bot account   acct-x4      D=0.25  B=0.32  R=1-(1-D)(1-B)=0.49
+  98th-pct benign acct acct-b167    D=0.05  B=0.18  R=0.23
+
+Telemetry for the BotShield run written to evidence/telemetry_demo.sqlite (table 'requests').

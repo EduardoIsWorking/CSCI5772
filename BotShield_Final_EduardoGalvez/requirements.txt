@@ -1,0 +1,6 @@
+# The BotShield system itself needs only the Python standard library (3.10+).
+numpy>=1.24        # learned-weight analysis (botshield/learn.py, run_experiments.py)
+matplotlib>=3.7    # figures (make_plots.py, notebook)
+notebook>=7        # run BotShield_Presentation.ipynb (or use VS Code's Jupyter extension)
+nbformat>=5        # only for scripts/build_notebook.py
+pytest>=7          # optional, for running tests

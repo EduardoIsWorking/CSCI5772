@@ -1,0 +1,22 @@
+{
+  "device_only": {
+    "throttle": 0.100001,
+    "challenge": 0.125001,
+    "block": 0.291667
+  },
+  "behavior_only": {
+    "throttle": 0.176397,
+    "challenge": 0.195025,
+    "block": 0.292513
+  },
+  "botshield_v1": {
+    "throttle": 0.248573,
+    "challenge": 0.285039,
+    "block": 0.499991
+  },
+  "botshield": {
+    "throttle": 0.197907,
+    "challenge": 0.226995,
+    "block": 0.41918
+  }
+}
